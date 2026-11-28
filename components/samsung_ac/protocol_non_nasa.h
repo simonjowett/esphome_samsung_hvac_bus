@@ -165,6 +165,7 @@ namespace esphome
         {
             Cmd20 = 0x20,
             Cmd54 = 0x54,
+            Cmd56 = 0x56,
             Cmd8D = 0x8d,
             CmdC0 = 0xc0,
             CmdC1 = 0xc1,
