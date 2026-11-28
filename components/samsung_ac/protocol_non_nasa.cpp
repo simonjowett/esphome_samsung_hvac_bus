@@ -635,23 +635,22 @@ namespace esphome
             switch (value)
             {
             case NonNasaMode::Auto:
-                return 0;
+                return 0x22;
+        
             case NonNasaMode::Cool:
-                return 1;
+                return 0x02;
+        
             case NonNasaMode::Dry:
-                return 2;
+                return 0x04;
+        
             case NonNasaMode::Fan:
-                return 3;
+                return 0x08;
+        
             case NonNasaMode::Heat:
-                return 4;
-                // NORMALVENT: 7
-                // EXCHANGEVENT: 15
-                // AIRFRESH: 23
-                // SLEEP: 31
-                // AUTOVENT: 79
-
+                return 0x01;
+        
             default:
-                return 0; // Auto
+                return 0x22;
             }
         }
 
